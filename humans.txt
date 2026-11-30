@@ -1,0 +1,16 @@
+/* TEAM */
+	Site: OpenSource Fan
+	YouTube: https://www.youtube.com/@OpenSourceFanOfficial
+	Channel: https://www.youtube.com/channel/UCxK8Ca6vmpu4eeHNpEUepfg
+
+/* THANKS */
+	Template: EV0 Astro Theme (MIT)
+	Author: Oscar Barajas Tavares / GNDX
+	GitHub: https://github.com/gndx/ev0-astro-theme
+	Original license file: /LICENSE
+
+/* SITE */
+	Last update: 2026/11/30
+	Languages: en, it, es, pt, fr, de, hi, id, ar, ru, ja, ko, tr, pl, ro
+	Doctype: Astro
+	Standards: HTML5, CSS3
