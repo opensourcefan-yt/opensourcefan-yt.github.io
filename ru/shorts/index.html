@@ -1,0 +1,81 @@
+<!DOCTYPE html><html lang="ru" dir="ltr" data-theme="dark"> <head><meta charset="UTF-8"><script>
+      /* Theme before first paint: saved choice, else the system preference, else dark. No flash. */
+      (function () {
+        var d = document.documentElement;
+        var t = null;
+        try {
+          t = localStorage.getItem('opensource-fan-theme');
+        } catch (e) {}
+        if (t !== 'light' && t !== 'dark') {
+          t = window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+        }
+        d.setAttribute('data-theme', t);
+        d.classList.add('js');
+        var m = document.querySelector('meta[name="theme-color"]');
+        if (m) m.setAttribute('content', t === 'light' ? '#ecf1f9' : '#07060c');
+      })();
+    </script><meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5"><meta name="generator" content="Astro v5.16.15"><meta name="theme-color" content="#07060c"><meta name="color-scheme" content="dark light"><title>Shorts · OpenSource Fan</title><meta name="description" content="OpenSource Fan — faceless-канал об open source: видео, Open Source Gift и заметки."><meta name="author" content="OpenSource Fan"><link rel="canonical" href="https://opensourcefan.pages.dev/ru/shorts/"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="alternate" hreflang="en" href="https://opensourcefan.pages.dev/en/shorts/"><link rel="alternate" hreflang="it" href="https://opensourcefan.pages.dev/it/shorts/"><link rel="alternate" hreflang="es" href="https://opensourcefan.pages.dev/es/shorts/"><link rel="alternate" hreflang="pt" href="https://opensourcefan.pages.dev/pt/shorts/"><link rel="alternate" hreflang="fr" href="https://opensourcefan.pages.dev/fr/shorts/"><link rel="alternate" hreflang="de" href="https://opensourcefan.pages.dev/de/shorts/"><link rel="alternate" hreflang="hi" href="https://opensourcefan.pages.dev/hi/shorts/"><link rel="alternate" hreflang="id" href="https://opensourcefan.pages.dev/id/shorts/"><link rel="alternate" hreflang="ar" href="https://opensourcefan.pages.dev/ar/shorts/"><link rel="alternate" hreflang="ru" href="https://opensourcefan.pages.dev/ru/shorts/"><link rel="alternate" hreflang="ja" href="https://opensourcefan.pages.dev/ja/shorts/"><link rel="alternate" hreflang="ko" href="https://opensourcefan.pages.dev/ko/shorts/"><link rel="alternate" hreflang="tr" href="https://opensourcefan.pages.dev/tr/shorts/"><link rel="alternate" hreflang="pl" href="https://opensourcefan.pages.dev/pl/shorts/"><link rel="alternate" hreflang="ro" href="https://opensourcefan.pages.dev/ro/shorts/"><link rel="alternate" hreflang="x-default" href="https://opensourcefan.pages.dev/en/shorts/"><meta property="og:type" content="website"><meta property="og:title" content="Shorts · OpenSource Fan"><meta property="og:description" content="OpenSource Fan — faceless-канал об open source: видео, Open Source Gift и заметки."><meta property="og:url" content="https://opensourcefan.pages.dev/ru/shorts/"><meta name="twitter:card" content="summary"><meta name="twitter:title" content="Shorts · OpenSource Fan"><meta name="twitter:description" content="OpenSource Fan — faceless-канал об open source: видео, Open Source Gift и заметки."><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Share+Tech+Mono&display=swap" rel="stylesheet"><style>@font-face{font-family:'Atkinson';src:url('/fonts/atkinson-regular.woff') format('woff');font-weight:400;font-style:normal;font-display:swap;}@font-face{font-family:'Atkinson';src:url('/fonts/atkinson-bold.woff') format('woff');font-weight:700;font-style:normal;font-display:swap;}</style><link rel="stylesheet" href="/_astro/_slug_.B3q6MuJF.css">
+<link rel="stylesheet" href="/_astro/_slug_.B8d1fmGA.css"></head> <body class="bg-ink-950 text-zinc-100 antialiased" data-page="page"> <div class="vhs-overlay" aria-hidden="true"></div> <header class="site-header is-scrolled" data-home="false"> <div class="site-header-inner mx-auto flex max-w-screen-lg items-center justify-between gap-2 px-4 py-2 sm:gap-3 sm:px-6"> <a href="/ru/" class="site-logo group flex shrink-0 items-baseline gap-2 no-underline" dir="ltr" aria-label="OpenSource Fan"> <span aria-hidden="true" class="font-display flicker text-xs tracking-[0.12em] text-cyan-neon sm:text-base sm:tracking-[0.18em]">OPENSOURCE</span> <span aria-hidden="true" class="logo-fan font-display text-xs tracking-[0.12em] text-magenta-neon sm:text-base sm:tracking-[0.18em]"><span class="logo-sizer">FAN</span><span class="logo-sizer">FUN</span><span class="logo-live" id="logo-live">FAN</span></span> </a> <nav class="hidden items-center gap-3 whitespace-nowrap lg:flex" aria-label="Меню"> <a class="nav-link" href="/ru/"> Главная </a><a class="nav-link" href="/ru/shorts/"> Shorts </a><a class="nav-link" href="/ru/#videos"> Видео </a><a class="nav-link" href="/ru/#gift"> Open Source Gift </a><a class="nav-link" href="/ru/#about"> О канале </a><a class="nav-link" href="/ru/blog/"> Блог </a><a class="nav-link" href="/ru/tags/"> Теги </a> <div class="lang-switch-wrap"> <label class="sr-only">Выбрать язык</label> <select class="lang-switch" data-storage-key="opensource-fan-lang" data-current="ru" aria-label="Язык"> <option value="en" data-href="/en/shorts/"> English </option><option value="it" data-href="/it/shorts/"> Italiano </option><option value="es" data-href="/es/shorts/"> Español </option><option value="pt" data-href="/pt/shorts/"> Português </option><option value="fr" data-href="/fr/shorts/"> Français </option><option value="de" data-href="/de/shorts/"> Deutsch </option><option value="hi" data-href="/hi/shorts/"> हिन्दी </option><option value="id" data-href="/id/shorts/"> Bahasa Indonesia </option><option value="ar" data-href="/ar/shorts/"> العربية </option><option value="ru" selected data-href="/ru/shorts/"> Русский </option><option value="ja" data-href="/ja/shorts/"> 日本語 </option><option value="ko" data-href="/ko/shorts/"> 한국어 </option><option value="tr" data-href="/tr/shorts/"> Türkçe </option><option value="pl" data-href="/pl/shorts/"> Polski </option><option value="ro" data-href="/ro/shorts/"> Română </option> </select> <span class="lang-switch-caret" aria-hidden="true"></span> </div> <script type="module">const c=document.querySelectorAll("select.lang-switch");c.forEach(t=>{t.dataset.bound!=="1"&&(t.dataset.bound="1",t.addEventListener("change",()=>{const e=t.selectedOptions[0],a=t.dataset.storageKey||"opensource-fan-lang",o=e?.value,n=e?.getAttribute("data-href");if(o)try{localStorage.setItem(a,o)}catch{}n&&(window.location.href=n)}))});</script> <button type="button" class="theme-toggle" data-theme-toggle aria-label="Переключить светлую/тёмную тему" title="Переключить светлую/тёмную тему"> <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <circle cx="12" cy="12" r="4"></circle> <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path> </svg> <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"></path> </svg> </button> <script type="module">const o="opensource-fan-theme",c=document.documentElement,n=document.querySelector('meta[name="theme-color"]');function a(t,e){c.setAttribute("data-theme",t),n&&n.setAttribute("content",t==="light"?"#f4f7fc":"#07060c"),window.dispatchEvent(new CustomEvent("themechange",{detail:{theme:t}}))}function r(){try{const t=localStorage.getItem(o);return t==="light"||t==="dark"?t:null}catch{return null}}document.querySelectorAll("[data-theme-toggle]").forEach(t=>{t.dataset.bound!=="1"&&(t.dataset.bound="1",t.addEventListener("click",()=>{const e=c.getAttribute("data-theme")==="light"?"dark":"light";try{localStorage.setItem(o,e)}catch{}a(e)}))});const l=window.matchMedia("(prefers-color-scheme: light)");l.addEventListener("change",t=>{r()||a(t.matches?"light":"dark")});</script> </nav> <div class="relative flex items-center gap-2 lg:hidden"> <div class="lang-switch-wrap"> <label class="sr-only">Выбрать язык</label> <select class="lang-switch" data-storage-key="opensource-fan-lang" data-current="ru" aria-label="Язык"> <option value="en" data-href="/en/shorts/"> English </option><option value="it" data-href="/it/shorts/"> Italiano </option><option value="es" data-href="/es/shorts/"> Español </option><option value="pt" data-href="/pt/shorts/"> Português </option><option value="fr" data-href="/fr/shorts/"> Français </option><option value="de" data-href="/de/shorts/"> Deutsch </option><option value="hi" data-href="/hi/shorts/"> हिन्दी </option><option value="id" data-href="/id/shorts/"> Bahasa Indonesia </option><option value="ar" data-href="/ar/shorts/"> العربية </option><option value="ru" selected data-href="/ru/shorts/"> Русский </option><option value="ja" data-href="/ja/shorts/"> 日本語 </option><option value="ko" data-href="/ko/shorts/"> 한국어 </option><option value="tr" data-href="/tr/shorts/"> Türkçe </option><option value="pl" data-href="/pl/shorts/"> Polski </option><option value="ro" data-href="/ro/shorts/"> Română </option> </select> <span class="lang-switch-caret" aria-hidden="true"></span> </div>  <button type="button" class="theme-toggle" data-theme-toggle aria-label="Переключить светлую/тёмную тему" title="Переключить светлую/тёмную тему"> <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <circle cx="12" cy="12" r="4"></circle> <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path> </svg> <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"></path> </svg> </button>  <input id="nav-toggle" type="checkbox" class="hidden"> <label id="show-button" for="nav-toggle" class="cursor-pointer text-cyan-neon"> <span class="sr-only">Меню</span> <svg class="h-6 fill-current" viewBox="0 0 20 20"> <title>Menu Open</title> <path d="M0 3h20v2H0V3z m0 6h20v2H0V9z m0 6h20v2H0V0z"></path> </svg> </label> <label id="hide-button" for="nav-toggle" class="hidden cursor-pointer text-magenta-neon"> <span class="sr-only">Закрыть меню</span> <svg class="h-6 fill-current" viewBox="0 0 20 20"> <title>Menu Close</title> <polygon points="11 9 22 9 22 11 11 11 11 22 9 22 9 11 -2 11 -2 9 9 9 9 -2 11 -2" transform="rotate(45 10 10)"></polygon> </svg> </label> <div id="nav-menu" class="mobile-menu-panel absolute end-0 top-12 z-30 hidden w-56 border border-cyan-neon/30 p-2 shadow-neon"> <ul class="flex flex-col"> <li> <a class="nav-link block px-3 py-2" href="/ru/"> Главная </a> </li><li> <a class="nav-link block px-3 py-2" href="/ru/shorts/"> Shorts </a> </li><li> <a class="nav-link block px-3 py-2" href="/ru/#videos"> Видео </a> </li><li> <a class="nav-link block px-3 py-2" href="/ru/#gift"> Open Source Gift </a> </li><li> <a class="nav-link block px-3 py-2" href="/ru/#about"> О канале </a> </li><li> <a class="nav-link block px-3 py-2" href="/ru/blog/"> Блог </a> </li><li> <a class="nav-link block px-3 py-2" href="/ru/tags/"> Теги </a> </li> </ul> </div> </div> </div> </header> <script>
+  /* Logo typewriter: FAN -> FUN -> FAN loop. Purely decorative: the link has a fixed aria-label, the letters are aria-hidden,
+     and without JS the logo stays a static "FAN"; with prefers-reduced-motion it is static too, randomly FAN or FUN per page load. */
+  (function () {
+    var live = document.getElementById('logo-live');
+    if (!live) return;
+    if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      /* No animation: show FAN or FUN at random (50/50) on each page load, static. */
+      live.textContent = Math.random() < 0.5 ? 'FAN' : 'FUN';
+      return;
+    }
+    var logo = live.closest('.site-logo');
+    logo.classList.add('is-typing');
+    var HOLD = 2000;
+    var STEP = 100;
+    var word = 'FAN';
+    var timer = null;
+    function later(fn, ms) {
+      timer = setTimeout(fn, ms);
+    }
+    function erase(to, done) {
+      var cur = live.textContent;
+      if (cur.length > to.length) {
+        live.textContent = cur.slice(0, -1);
+        later(function () {
+          erase(to, done);
+        }, STEP);
+      } else done();
+    }
+    function type(full, done) {
+      var cur = live.textContent;
+      if (cur.length < full.length) {
+        live.textContent = full.slice(0, cur.length + 1);
+        later(function () {
+          type(full, done);
+        }, STEP);
+      } else done();
+    }
+    function cycle() {
+      var next = word === 'FAN' ? 'FUN' : 'FAN';
+      erase('F', function () {
+        type(next, function () {
+          word = next;
+          later(cycle, HOLD);
+        });
+      });
+    }
+    function start() {
+      later(cycle, HOLD);
+    }
+    document.addEventListener('visibilitychange', function () {
+      if (document.hidden) {
+        clearTimeout(timer);
+        timer = null;
+      } else if (timer === null) {
+        live.textContent = word;
+        start();
+      }
+    });
+    start();
+  })();
+</script>  <div class="header-offset" aria-hidden="true"></div> <div class="band band-a relative z-10"> <div class="band-inner mx-auto w-full max-w-screen-lg px-4 pb-8 pt-6 sm:px-6 sm:pb-10 sm:pt-8"> <h1 class="font-display text-2xl text-2xl uppercase tracking-[0.14em] text-cyan-neon">Shorts</h1> </div> </div><main class="band band-b page-main relative z-10"> <div class="band-inner mx-auto w-full max-w-screen-lg px-4 py-8 sm:px-6 sm:py-12">   <ul class="grid grid-cols-2 gap-4 sm:grid-cols-3 sm:gap-6 md:grid-cols-4"><li class="flex flex-col border border-cyan-neon/20 bg-ink-900/80 hover:border-magenta-neon/50"><a class="block flex-1" href="https://www.youtube.com/shorts/kswbsh97sqg" rel="noopener noreferrer"><img src="/shorts/kswbsh97sqg.webp" alt="" width="540" height="960" class="aspect-[9/16] w-full object-cover" loading="lazy"><p class="px-3 pt-2 font-mono text-sm text-cyan-neon">Dub your videos with AI, free, on your own PC</p></a><p class="pb-2"></p></li></ul>  </div> </main>  <footer class="band band-a site-footer relative z-10"> <div class="band-inner mx-auto w-full max-w-screen-lg px-4 py-8 text-center text-xs leading-relaxed text-zinc-400 sm:px-6"> <p>
+&copy; 2026 OpenSource Fan ·
+<a class="text-cyan-neon hover:underline" href="https://www.youtube.com/@OpenSourceFanOfficial" rel="noopener noreferrer" dir="ltr">@OpenSourceFanOfficial</a> </p> <p class="mt-2"> Сайт основан на EV0 Astro Theme от GNDX (Oscar Barajas), лицензия MIT. <a class="text-zinc-300 underline decoration-dashed" href="https://github.com/gndx/ev0-astro-theme" rel="noopener noreferrer">ev0-astro-theme</a> </p> </div> </footer> </body></html>
