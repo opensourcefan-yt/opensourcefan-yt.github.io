@@ -4,15 +4,20 @@
       a{color:#22d3ee}
       ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:.5rem 1rem;justify-content:center}
     </style><script>(function(){const targets = {"en":"/en/shorts/win-mac-linux-open-source-voicestudio/","it":"/it/shorts/win-mac-linux-open-source-voicestudio/"};
+const aliases = {"in":"id","iw":"he","tl":"fil","nb":"no","nn":"no","zh-tw":"zh-tw","zh-hk":"zh-tw","zh-mo":"zh-tw","zh-hant":"zh-tw","zh-hant-tw":"zh-tw","zh-hant-hk":"zh-tw","zh-cn":"zh","zh-sg":"zh","zh-hans":"zh","zh-hans-cn":"zh","sr-latn":"sr-latn","sr-latn-rs":"sr-latn","sr-latn-ba":"sr-latn","sr-latn-me":"sr-latn"};
 
       (function () {
         var langs = (navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || 'en']);
-        var alias = { in: 'id' };
+        var has = function (o, k) { return Object.prototype.hasOwnProperty.call(o, k); };
         var to = targets.en;
         for (var i = 0; i < langs.length; i++) {
-          var code = String(langs[i] || '').toLowerCase().split('-')[0];
-          code = alias[code] || code;
-          if (Object.prototype.hasOwnProperty.call(targets, code)) { to = targets[code]; break; }
+          var full = String(langs[i] || '').toLowerCase().replace('_', '-');
+          var base = full.split('-')[0];
+          // exact tag, alias of the tag (zh-HK -> zh-tw, nb-NO -> no), then base language (+ alias: in -> id, iw -> he, tl -> fil)
+          var cands = [full, aliases[full], base, aliases[base]];
+          var hit = null;
+          for (var j = 0; j < cands.length; j++) { if (cands[j] && has(targets, cands[j])) { hit = cands[j]; break; } }
+          if (hit) { to = targets[hit]; break; }
         }
         location.replace(to);
       })();

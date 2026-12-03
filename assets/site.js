@@ -261,7 +261,23 @@
     }
 
     function options(menu) {
-      return Array.prototype.slice.call(menu.querySelectorAll('a.lang-switch-opt'));
+      // Only the options that are not filtered out by the search field.
+      return Array.prototype.slice.call(menu.querySelectorAll('li:not([hidden]) > a.lang-switch-opt'));
+    }
+
+    // Lower case, no accents: "Türkçe" matches "turk", "Čeština" matches "ces".
+    function fold(text) {
+      var t = String(text || '').toLowerCase();
+      try { t = t.normalize('NFD').replace(/[\u0300-\u036f]/g, ''); } catch (e) { /* old browsers: plain lower case */ }
+      return t;
+    }
+
+    function filterMenu(menu, query) {
+      var q = fold(query).trim();
+      menu.querySelectorAll('.lang-switch-list > li').forEach(function (li) {
+        var hay = li.__fold || (li.__fold = fold(li.getAttribute('data-search')));
+        li.hidden = !!q && hay.indexOf(q) === -1;
+      });
     }
 
     menus.forEach(function (menu) {
@@ -273,7 +289,31 @@
         menus.forEach(function (other) {
           if (other !== menu) other.open = false;
         });
+        // Long list: open it with the current language in view (scrolls the list only, never the page).
+        var list = menu.querySelector('.lang-switch-list');
+        var cur = menu.querySelector('a.lang-switch-opt[aria-current]');
+        if (list && cur && cur.parentNode) {
+          list.scrollTop = Math.max(0, cur.parentNode.offsetTop - list.clientHeight / 2 + cur.parentNode.offsetHeight / 2);
+        }
       });
+
+      // Search field (shown by CSS when JS runs): filters by native name, English name or code.
+      var search = menu.querySelector('.lang-switch-search');
+      if (search) {
+        search.addEventListener('input', function () { filterMenu(menu, search.value); });
+        search.addEventListener('keydown', function (event) {
+          if (event.key === 'Enter') {
+            event.preventDefault();
+            var first = options(menu)[0];
+            if (first) first.click();
+          }
+        });
+        menu.addEventListener('toggle', function () {
+          if (menu.open) return;
+          search.value = '';
+          filterMenu(menu, '');
+        });
+      }
 
       // Remember the choice, then follow the link.
       menu.addEventListener('click', function (event) {
