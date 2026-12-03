@@ -1,0 +1,6 @@
+# Cloudflare Pages custom headers (static assets). GitHub Pages ignores this file.
+# Shared assets keep a fixed name, so browsers must revalidate (ETag -> 304 when unchanged, new file right after an upload).
+/assets/*
+  Cache-Control: no-cache
+/_astro/*
+  Cache-Control: no-cache
